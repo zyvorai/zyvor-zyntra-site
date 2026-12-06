@@ -9,6 +9,8 @@ docker pull ghcr.io/zyvorai/zyntra:0.5.0
 helm pull oci://ghcr.io/zyvorai/charts/zyntra
 ```
 
+The Mac app is versioned separately from the container image and Helm chart. The current Mac app is **0.5.2**: [Zyntra-0.5.2.dmg](https://github.com/zyvorai/zyvor-zyntra-site/releases/tag/mac-v0.5.2) (release `mac-v0.5.2`, with a `.sha256` file). The `0.5.0` above is the container image tag.
+
 ## License
 
 Zyntra requires a commercial license from Zyvor AI Labs to run; a 30-day trial key is available. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Price: INR 509,999 per cluster per year incl. 18% GST in India; US$5,145 per cluster per year excl. tax elsewhere. Buy: https://zyvor.dev/buy#zyntra. Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Sales: sales@zyvor.dev
