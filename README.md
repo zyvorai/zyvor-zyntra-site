@@ -1,3 +1,5 @@
+<img src="docs/assets/hero.svg" width="100%" alt="Zyntra: Know the next best action, and why.">
+
 # Zyntra
 
 Know the next best action, and why.
