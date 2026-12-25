@@ -2,6 +2,8 @@
 
 # Zyntra
 
+**Signals in, a ranked and explained next action out, and a person says yes.**
+
 Zyntra is decision intelligence for infrastructure teams: live eBPF, GPU and host signals become ranked, explainable actions that a person approves. Changes are dry-run by default.
 
 This repository hosts the public [download page](https://zyvorai.github.io/zyvor-zyntra-site/) and the Mac releases. The source code is not here.
