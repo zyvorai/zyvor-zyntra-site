@@ -2,16 +2,22 @@
 
 # Zyntra
 
-Know the next best action, and why.
+Zyntra is decision intelligence for infrastructure teams: live eBPF, GPU and host signals become ranked, explainable actions that a person approves. Changes are dry-run by default.
 
-This repository hosts the public download page and binary releases for Zyntra. Container images are on GitHub Container Registry.
+This repository hosts the public [download page](https://zyvorai.github.io/zyvor-zyntra-site/) and the Mac releases. The source code is not here.
+
+## Quickstart
+
+On a Mac with Apple silicon and macOS 15 or later, download [Zyntra-0.5.2.dmg](https://github.com/zyvorai/zyvor-zyntra-site/releases/tag/mac-v0.5.2) (release `mac-v0.5.2`, with a `.sha256` file). It is Developer ID signed and notarized by Apple.
+
+## Container image and Helm chart
 
 ```
-docker pull ghcr.io/zyvorai/zyntra:0.5.0
-helm pull oci://ghcr.io/zyvorai/charts/zyntra
+ghcr.io/zyvorai/zyntra:0.5.0
+oci://ghcr.io/zyvorai/charts/zyntra
 ```
 
-The Mac app is versioned separately from the container image and Helm chart. The current Mac app is **0.5.2**: [Zyntra-0.5.2.dmg](https://github.com/zyvorai/zyvor-zyntra-site/releases/tag/mac-v0.5.2) (release `mac-v0.5.2`, with a `.sha256` file). The `0.5.0` above is the container image tag.
+GitHub Container Registry currently asks for authentication for both, so they cannot be pulled anonymously (checked 2026-12-25). The Mac app is versioned separately: `0.5.0` above is the container image tag.
 
 ## License
 
