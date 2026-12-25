@@ -19,8 +19,12 @@ oci://ghcr.io/zyvorai/charts/zyntra
 
 GitHub Container Registry currently asks for authentication for both, so they cannot be pulled anonymously (checked 2026-12-25). The Mac app is versioned separately: `0.5.0` above is the container image tag.
 
-## License
+## Licence
 
-**Free, with no order** ([Zyntra Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-Under the Zyntra Free Use Addendum, Zyntra is free to evaluate for 60 days (no production use) and free for your own internal operations on up to 3 nodes, production included; other use needs a commercial license beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md) from Zyvor AI Labs. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Price: INR 509,999 per cluster per year incl. 18% GST in India; US$5,145 per cluster per year excl. tax elsewhere. Buy: https://zyvor.dev/buy#zyntra. Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. Sales: sales@zyvor.dev
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
