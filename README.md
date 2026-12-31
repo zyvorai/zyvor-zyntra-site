@@ -12,6 +12,16 @@ This repository hosts the public [download page](https://zyvorai.github.io/zyvor
 
 On a Mac with Apple silicon and macOS 15 or later, download [Zyntra-0.5.2.dmg](https://github.com/zyvorai/zyvor-zyntra-site/releases/tag/mac-v0.5.2) (release `mac-v0.5.2`, with a `.sha256` file). It is Developer ID signed and notarized by Apple.
 
+## Coming in the next version of the Mac app
+
+Not in the 0.5.2 download.
+
+- **Native screens** for Overview, Gaps, Plan, Simulate, Approvals, Audit and Ask Zyntra.
+- **KPI detail**: history, what drives it and the actions that reach it.
+- **Menu bar item** with what is off target and waiting for approval, and **notifications** you can switch on.
+- **Audit export** to CSV.
+- **A new app icon.**
+
 ## Container image and Helm chart
 
 ```
